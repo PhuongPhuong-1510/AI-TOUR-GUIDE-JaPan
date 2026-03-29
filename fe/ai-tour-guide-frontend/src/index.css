@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === CUSTOM GLOBAL STYLES === */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #0d1428;
+  /* Thêm các font-family hoặc cài đặt cơ bản khác ở đây */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* === ANIMATIONS === */
+@keyframes bounceSlow {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-5px, -5px);
+  }
+  50% {
+    transform: translate(5px, 5px);
+  }
+  75% {
+    transform: translate(-5px, 5px);
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounceSlow 3s infinite;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+.font-emoji {
+  /* Ưu tiên các font hệ thống có hỗ trợ Emoji màu */
+  font-family: 
+    'Segoe UI Emoji',     /* Windows Color Emoji */
+    'Apple Color Emoji',   /* macOS/iOS Color Emoji */
+    'Noto Color Emoji',    /* Google/Android Color Emoji */
+    -apple-system,         /* macOS/iOS system font fallback */
+    BlinkMacSystemFont,    /* macOS Chrome/Edge fallback */
+    'Segoe UI',           /* Windows system font fallback */
+    Roboto,                /* Android system font fallback */
+    Arial,                 /* General fallback */
+    sans-serif;
+}

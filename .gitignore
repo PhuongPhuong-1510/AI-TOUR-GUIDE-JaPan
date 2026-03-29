@@ -1,0 +1,5 @@
+.env
+dist
+build
+be/ai-tour-guide-backend/serviceAccountKey.json
+be/ai-tour-guide-backend/config/serviceAccountKey.json

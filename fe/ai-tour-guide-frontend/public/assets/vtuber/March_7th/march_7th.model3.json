@@ -1,0 +1,44 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "March_7th.moc3",
+    "Textures": [
+      "March_7th.4096/texture_00.png",
+      "March_7th.4096/texture_01.png"
+    ],
+    "Physics": "March_7th.physics3.json",
+    "DisplayInfo": "March_7th.cdi3.json",
+    "Expressions": [
+      { "Name": "Che mặt", "File": "exp/1.exp3.json" },
+      { "Name": "Yeah / Bắn tim", "File": "exp/2.exp3.json" },
+      { "Name": "Chụp ảnh", "File": "exp/3.exp3.json" },
+      { "Name": "Đỏ mặt", "File": "exp/4.exp3.json" },
+      { "Name": "Tối sầm (Giận)", "File": "exp/5.exp3.json" },
+      { "Name": "Khóc", "File": "exp/6.exp3.json" },
+      { "Name": "Đổ mồ hôi", "File": "exp/7.exp3.json" },
+      { "Name": "Mắt ngôi sao", "File": "exp/8.exp3.json" }
+    ],
+    "Motions": {
+      "Action": [
+        { "File": "motions/zhaiyan.motion3.json" },
+        { "File": "motions/zhaoxiang.motion3.json" }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": []
+    }
+  ],
+  "HitAreas": []
+}

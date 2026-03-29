@@ -1,0 +1,36 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Asuka.moc3",
+    "Textures": [
+      "Asuka.4096/texture_00.png"
+    ],
+    "Physics": "Asuka.physics3.json",
+    "DisplayInfo": "Asuka.cdi3.json",
+    "Expressions": [
+      { "Name": "Coat Toggle (Áo khoác)", "File": "EXPRESSIONS/coat toggle.exp3.json" },
+      { "Name": "Gloom (U buồn)", "File": "EXPRESSIONS/Gloom.exp3.json" },
+      { "Name": "Happy Sparkle (Hạnh phúc)", "File": "EXPRESSIONS/Happy Sparkle.exp3.json" },
+      { "Name": "Star Eyes Toggle (Mắt sao)", "File": "EXPRESSIONS/Star Eyes Toggle.exp3.json" }
+      
+    ],
+    "Motions": {
+      "Action": [
+        { "File": "ANIMATIONS/cry.motion3.json" },
+        { "File": "ANIMATIONS/Hand wave.motion3.json" }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": []
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": []
+    }
+  ]
+}
